@@ -1,0 +1,9 @@
+/target
+/standalone
+*.pdb
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
